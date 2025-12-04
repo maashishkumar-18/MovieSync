@@ -45,7 +45,6 @@ wandb/
 *.log
 
 !/latentsync/utils/mask*.png
-/checkpoints/
 !/assets/*
 !/docs/*
 !/internal/*.png
